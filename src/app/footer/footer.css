@@ -1,0 +1,34 @@
+
+
+p.addr {
+    margin-bottom: 0rem;
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 5rem;
+}
+ .social-link i {
+    font-size: 1.8rem;
+    color: #ffffff;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/*
+.social-link i:hover {
+    color: #ff0000;
+    transform: scale(1.2);
+} */
+
+/* 
+.footer-line {
+    border: none;
+    border-top: 2px solid red;
+}
+
+
+::placeholder {
+    color: white;
+} */

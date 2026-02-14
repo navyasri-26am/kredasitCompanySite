@@ -1,0 +1,26 @@
+.bgdark{
+    background-color: black;
+}
+
+.bordertype{
+    border: 1px solid black;
+    
+}
+.bordertype1{
+  border-radius: 10px;
+}
+.borderRadius{
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    /* border: none;
+    padding: 5px; */
+    background-color: grey;
+    margin-left: 10px;
+}
+
+.carousel-indicators .active{
+  background-color: #05a3c0;
+}
+
+

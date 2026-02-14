@@ -1,0 +1,459 @@
+<!-- <div class="container-fluid p-0 bg-light">
+    <img src="bde-header-img.jpg" class="img-fluid" alt="">
+    <div class="container ">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0 py-3">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none color">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">BDE Registration</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+
+<div class="bdeimage">
+    <div class="form-container my-4">
+        <form class="registration-form mt-4" [formGroup]="bdeForm" (ngSubmit)="submitForm()">
+            <h4 class="text-center mb-4 head">Business Development<br>
+                Executive Registration</h4>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required" formControlName="FirstName">First Name</label>
+                        <input [(ngModel)]="showMoreControls" [ngModelOptions]="{standalone: true}">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Last Name</label>
+                        <input type="text" id="lastName" class="form-control" required formControlName="LastName">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Middle Name</label>
+                        <input type="userName" id="middleName"  class="form-control" required
+                            formControlName="MiddleName">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">User Name</label>
+                        <input type="userName" id="userName"  class="form-control" required
+                            formControlName="UserName">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Password</label>
+                        <input type="password" class="form-control" required formControlName="Password">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Mobile Number</label>
+                        <input type="number" class="form-control" required formControlName="MobileNumber">
+                    </div>
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="date" placeholder="DD-MM-YYYY" id="dob" name="dob" class="form-control"
+                            formControlName="Dob">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Email</label>
+                        <input type="email" class="form-control" required formControlName="Email">
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <label class="form-label required">Aadhar Number</label>
+                    <input type="text" name="aadharNumber" id="aadharNumber" class="form-control" required
+                        formControlName="AadharNumber">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label required">Upload Aadhar copy</label>
+                    <input type="file" class="form-control" id="AadharF" name="AadharF" formControlName="AadharCopy">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <label class="form-label required">PAN Number</label>
+                    <input type="text" name="PanNumber" id="PanNumber" class="form-control" required
+                        formControlName="Pannumber">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label required">Upload Pan copy</label>
+
+                    <input type="file" class="form-control" id="PANF" name="PANF" formControlName="PanCopy">
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="form-label required">Address</label>
+                <input type="text" name="Address" id="Address" class="form-control" required formControlName="Address">
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Pin Code</label>
+                        <input type="text" id="pincode" class="form-control" required [(ngModel)]="pincode" [ngModelOptions]="{standalone: true}" >
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Area</label>
+                        <select class="form-control">
+                            <option>---Select Area---</option>
+                            @for(area of allpincodes;track $index){
+                                <option>{{area.Name}}</option>
+                            }
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">State</label>
+                        <select id="State_ddl" name="State_ddl" class="form-control" required [(ngModel)]="selectedStateSignal" [ngModelOptions]="{standalone: true}">
+                            <option>---Select State---</option>
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Karnataka">Karnataka</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">District</label>
+                        <select id="District_ddl" name="District_ddl" class="form-control" required
+                         [(ngModel)]="selectedDistrict">
+                            <option>---Select District---</option>
+                            <option *ngFor="let district of allDistricts">{{district.name}}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Referred By with BDE Code</label>
+                <input type="text" id="RefferedBy" name="RefferedBy" class="form-control" required
+                    formControlName="RefferedByBdecode">
+            </div>
+
+            <div class="form-group">
+                <div class="form-check">
+                    <input type="checkbox" class="form-check-input" id="terms" required formControlName="terms">
+                    <label class="form-check-label" for="terms">I have read and agree with the
+                        <a data-bs-toggle="modal" data-bs-target="#termsModal" class="color text-decoration-none">Terms
+                            and Conditions</a></label>
+                </div>
+            </div>
+            <div class="text-center">
+                 <div *ngIf="responseMessage()" class="mt-2">
+                {{ responseMessage() }} <span *ngIf="bdeCode()">BDE Code: {{ bdeCode() }}</span>
+            </div>
+                <button type="submit" class="btn btn-register mt-3">Register</button>
+
+            </div>
+           
+        </form>
+    </div>
+</div> -->
+
+
+
+<div class="container-fluid p-0 bg-light">
+    <img src="bde-header-img.jpg" class="img-fluid" alt="">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0 py-3">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none color">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">BDE Registration</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<div class="bdeimage">
+    <div class="form-container my-4">
+        <form class="registration-form mt-4" [formGroup]="bdeForm" (ngSubmit)="submitForm()">
+            <h4 class="text-center mb-4 head">Business Development<br>Executive Registration</h4>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">First Name</label>
+                        <input type="text" class="form-control" formControlName="FirstName">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Last Name</label>
+                        <input type="text" class="form-control" formControlName="LastName">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label">Middle Name</label>
+                        <input type="text" class="form-control" formControlName="MiddleName">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">User Name</label>
+                        <input type="text" class="form-control" formControlName="UserName">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Password</label>
+                        <input type="password" class="form-control" formControlName="Password">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Mobile Number</label>
+                        <input type="number" class="form-control" formControlName="MobileNumber">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="date" class="form-control" formControlName="Dob">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Email</label>
+                        <input type="email" class="form-control" formControlName="Email">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <label class="form-label required">Aadhar Number</label>
+                    <input type="text" class="form-control" formControlName="AadharNumber">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label ">Upload Aadhar copy</label>
+                    <input type="file" class="form-control" (change)="onFileChange($event,'AadharCopy')">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <label class="form-label required">PAN Number</label>
+                    <input type="text" class="form-control" formControlName="Pannumber">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Upload Pan copy</label>
+                    <input type="file" class="form-control" (change)="onFileChange($event,'PanCopy')">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label required">Address</label>
+                <input type="text" class="form-control" formControlName="Address">
+            </div>
+
+            <!-- <div class="row">
+        <div class="col-md-6">
+          <div class="form-group">
+            <label class="form-label required">Pin Code</label>
+            <input type="text" class="form-control" formControlName="PinCode">
+          </div>
+        </div>
+        <div class="col-md-6">
+
+            <label class="form-label required">Area</label>
+            <select class="form-control" formControlName="Area">
+              <option value="">---Select Area---</option>
+              @for(area of allpincodes;track $index){
+              <option>{{ area.Name }}</option>
+              }
+            </select>
+        </div>
+      </div> -->
+
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">Pin Code</label>
+                        <input type="text" class="form-control" required formControlName="PinCode">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label required">Area</label>
+                    <select class="form-control" formControlName="Area" required>
+                        <option value="">-- Select Area --</option>
+                        @for (areatype of allpincodes(); track $index) {
+                        <option [value]="areatype.Name">{{ areatype.Name }}</option>
+                        }
+                    </select>
+                </div>
+            </div>
+            <!-- <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">State</label>                        
+                        <input type="text" class="form-control" [value]="pincodestate"  formControlName="State" required readonly>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">District</label>
+                        <input type="text" class="form-control" [value]="district"  formControlName="District" required readonly>
+                    </div>
+                </div>
+            </div> -->
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">State</label>
+                        <input type="text" class="form-control" formControlName="State" required readonly>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="form-label required">District</label>
+                        <input type="text" class="form-control" formControlName="District" required readonly>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Referred By with BDE Code</label>
+                <input type="text" class="form-control" formControlName="RefferedByBdecode">
+            </div>
+
+            <div class="form-group">
+                <div class="form-check">
+                    <input type="checkbox" class="form-check-input" formControlName="terms" required>
+                    <label class="form-check-label">I have read and agree with the
+                        <a data-bs-toggle="modal" data-bs-target="#termsModal" class="color text-decoration-none">Terms
+                            and Conditions</a>
+                    </label>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <div *ngIf="responseMessage()" class="mt-2">
+                    {{ responseMessage() }} <span *ngIf="bdeCode()">BDE Code: {{ bdeCode() }}</span>
+                </div>
+                <button type="submit" class="btn btn-register mt-3">Register</button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+
+
+<!-- Modal -->
+<div class="modal" id="termsModal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h4 class="modal-title color">Terms and Conditions for Business Development Executive
+                </h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- Modal body -->
+
+            <div class="modal-body">
+                <h6>Terms of Use</h6>
+                <p>The following terms and conditions govern your position as a Business Development Executive (BDE) at
+                    Kredas IT and ITES India Private Limited. Please read these terms carefully before accepting your
+                    role.</p>
+
+                <h6>Definitions</h6>
+                <p>"BDE" or "You" refers to the Business Development Executive who will be working with Kredas IT and
+                    ITES India Private Limited.</p>
+
+                <h6>Role and Responsibilities</h6>
+                <p>As a Business Development Executive at Kredas, you will be responsible for:</p>
+                <ul>
+                    <li>Identifying and pursuing new business opportunities</li>
+                    <li>Building and maintaining client relationships</li>
+                    <li>Representing Kredas in professional business settings</li>
+                    <li>Meeting sales targets and business development goals</li>
+                    <li>Following company policies and procedures</li>
+                </ul>
+
+                <h6>Confidentiality</h6>
+                <p>During your engagement with Kredas, you will have access to confidential information. You agree to:
+                </p>
+                <ul>
+                    <li>Maintain strict confidentiality of company and client information</li>
+                    <li>Not share or disclose any proprietary information to third parties</li>
+                    <li>Use confidential information only for authorized business purposes</li>
+                </ul>
+
+                <h6>Intellectual Property</h6>
+                <p>All work products, strategies, and materials created during your employment remain the property of
+                    Kredas IT and ITES India Private Limited This includes:</p>
+                <ul>
+                    <li>Sales strategies and plans</li>
+                    <li>Client databases and information</li>
+                    <li>Marketing materials and presentations</li>
+                    <li>Business development tools and resources</li>
+                </ul>
+
+                <h6>Company Policies</h6>
+                <p>You agree to comply with all company policies, including but not limited to:</p>
+                <ul>
+                    <li>Code of conduct</li>
+                    <li>Sales practices and guidelines</li>
+                    <li>Reporting and documentation requirements</li>
+                    <li>Professional behavior standards</li>
+                </ul>
+
+                <h6>General Terms</h6>
+                <p>These terms are subject to change, and any modifications will be communicated to you. Your continued
+                    engagement with Kredas indicates acceptance of these terms.</p>
+            </div>
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" class="btn btn-register" (click)="accept()">Accept</button>
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+            </div>
+
+        </div>
+
+
+    </div>
+</div>

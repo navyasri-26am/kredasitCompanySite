@@ -1,0 +1,39 @@
+<nav class="navbar navbar-expand-lg bg-light navbar-light">
+    <div class="container">
+        <a class="navbar-brand" href="#"><img src="Kredas-IT-Web-logo.png" class="img-fluid" alt=""></a>
+        <button class="navbar-toggler border-0" type="button" (click)="open()">
+            <span class="navbar-toggler-icon "></span>
+        </button>
+        <div class="collapse navbar-collapse  justify-content-end" id="collapsibleNavbar" [ngClass]="{'show':navOpen}">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link text-uppercase fw-semibold" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-uppercase fw-semibold" routerLink="/aboutus">AboutUs</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-uppercase fw-semibold"routerLink="/serviceTypeheader" href="#">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-uppercase fw-semibold" routerLink="/technology">Technology</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-uppercase fw-semibold" routerLink="/careers">Careers</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-uppercase fw-semibold" routerLink="/contactus">ContactUs</a>
+                </li>
+                <li>
+                    <a href="" class="btn text-uppercase btnactive text-white px-3" routerLink="/login">Signup/Login</a>
+                </li>
+            </ul>
+            <!-- <div class="btn-group  overflow-hidden">
+                <button type="button" class="btn text-white" [ngClass]="activeBtn === 1 ? 'btnactive ' : 'btninactive'"
+                    (click)="setActive(1)">SignUp </button>
+                <button type="button" class="btn text-white" [ngClass]="activeBtn === 2 ? 'btnactive' : 'btninactive'"
+                    (click)="setActive(2)">Login</button>
+            </div> -->
+        </div>
+    </div>
+</nav>

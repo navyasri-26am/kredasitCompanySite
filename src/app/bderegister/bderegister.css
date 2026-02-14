@@ -1,0 +1,107 @@
+/* .bdeimage{
+    background-image: url('../../../public/bde-bg.jpg');
+     background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.form-container {
+    background: linear-gradient(180deg, rgba(5, 163, 192, 0.95) 0%, rgba(0, 0, 0, 1.5) 100%);
+    border-radius: 50%;
+    width: 920px;
+    height: 920px;
+    padding: 10px;
+    color: white;
+    position: relative;
+}
+
+.registration-form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+.form-group {
+    margin-bottom: 8px;
+}
+.required::after {
+    content: "*";
+    color: #ff4444;
+}
+.form-control {
+    padding: 4px 8px;
+    height: 30px;
+    font-size: 0.9rem;
+    border-radius: 15px;
+}
+
+
+@media (max-width: 768px) {
+    .form-container {
+        border-radius: 25px;
+        width: 95%;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+.btn-register{
+    background-color: #05a3c0;
+    color: white;
+    border-radius: 10px;
+} */
+
+
+
+.bdeimage{
+    background-image: url('../../../public/bde-bg.jpg');
+     background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.form-container {
+    background: linear-gradient(180deg, rgba(5, 163, 192, 0.95) 0%, rgba(0, 0, 0, 1.5) 100%);
+    border-radius: 50%;
+    width: 920px;
+    height: 920px;
+    padding: 10px;
+    color: white;
+    position: relative;
+}
+
+.registration-form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+.form-group {
+    margin-bottom: 8px;
+}
+.required::after {
+    content: "*";
+    color: #ff4444;
+}
+.form-control {
+    padding: 4px 8px;
+    height: 30px;
+    font-size: 0.9rem;
+    border-radius: 15px;
+}
+
+
+@media (max-width: 768px) {
+    .form-container {
+        border-radius: 25px;
+        width: 95%;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+.btn-register{
+    background-color: #05a3c0;
+    color: white;
+    border-radius: 10px;
+}

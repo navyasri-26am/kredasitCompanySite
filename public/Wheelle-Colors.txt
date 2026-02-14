@@ -1,0 +1,19 @@
+Primary Color - #112f57
+Secondary Color1 - #e91c24
+
+footer bg - #112f57
+footer text - #edf6fc
+
+Text - #666666
+
+Font - Poppins
+
+www.kredasit.com - #01a4c0
+
+
+
+Vender Ad text
+
+Car Insurance At 70% Off
+
+Save Upto 70% Off on Car Insurance Premiums with Zero Depreciation

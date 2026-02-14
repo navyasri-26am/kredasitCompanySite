@@ -1,0 +1,26 @@
+/* .slider-wrapper {
+  /* overflow: hidden; *
+  width: 100%;
+  /* optionally fix max-width *
+  max-width: 1200px;
+ 
+}
+
+.slide {
+  flex: 0 0 25%; /* show 4 slides at a time = each takes 25% *
+  box-sizing: border-box;
+  padding: 15px;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+} */
+
+
+
+.btn{
+    background-color: #05a3c0;
+    border-radius: 0px;
+}

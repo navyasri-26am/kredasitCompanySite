@@ -1,0 +1,56 @@
+
+.slide {
+  flex: 0 0 25%; /* show 4 slides at a time = each takes 25% */
+  box-sizing: border-box;
+  padding: 15px;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+.active{
+    background-color: #05a3c0;
+}
+.borderRadius {
+    border-radius: 50%;
+    /* width: 15px;
+    height: 15px; */
+    border: none;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+.borderRadius1{
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    /* border: none;
+    padding: 5px; */
+    /* margin-left: 10px; */
+}
+
+
+
+
+
+/* .multi-carousel .multi-carousel-inner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 0;
+}
+
+.multi-carousel .multi-carousel-inner .multi-carousel-item {
+    display: inline-block;
+    width: 25%;
+    font-size: 16px;
+    transition: all .3s 
+ease-out;
+    padding: 0 3px;
+} */

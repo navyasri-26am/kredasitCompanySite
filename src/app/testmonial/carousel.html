@@ -1,0 +1,80 @@
+<!-- 
+<div class="text-center mt-5 mb-5 alert alert-success pa-2 w-50 mx-auto" *ngIf="isloading()">Loading banners...</div>
+
+<!-- Carousel --
+
+<div *ngIf="!isloading() && images1().length > 0" id="demo" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    @for (item of images1(); track $index) {
+      <div class="carousel-item" [class.active]="$index === 0">
+        <a [href]="item.url" target="_blank">
+            <div class="carousel-caption d-flex align-items-center  justify-content-center">
+                    <div class="text-center text-light fw-bold text-uppercase fs-1">
+                        <p >First Slide Title</p>
+                        <p>Description for the first slide.</p>
+                    </div>
+                </div>
+          <img [src]="item.src" alt="fashque" class="d-block w-100">
+        </a>
+      </div>
+    }
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div> -->
+
+
+<div class="container-fluid p-0">
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+        <!-- The slideshow/carousel -->
+        <div class="carousel-inner">
+            <div class="carousel-item active ">
+                <div class="carousel-caption d-flex align-items-center h-100 justify-content-center  align-items-center">
+                    <div class="text-white">
+                        <h6 class="fw-bold fontSize text-uppercase">Driving<span class="color"> Innovation,</span><br>
+                        SHAPING THE FUTURE.</h6>
+                        <p class="fw-semibold">Driving innovation, shaping the future. Your journey to success starts with our code.</p>
+                        <a class="btn btn-info px-4 text-light fw-semibold py-2 mb-2  border-0 bgCol" routerLink="/aboutus">About Us</a>
+                    </div>
+                </div>
+                <img src="slider-img-1.jpg" alt="" class="d-block" style="width:100%">
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-caption d-flex align-items-center h-100  justify-content-center align-items-center">
+                    <div class="text-white">
+                        <h6 class="fw-bold fontSize text-uppercase">Driving<span class="color"> Innovation,</span><br>
+                        SHAPING THE FUTURE.</h6>
+                        <p class="fw-semibold">Driving innovation, shaping the future. Your journey to success starts with our code.</p>
+                        <a class="btn btn-info px-4 text-light fw-semibold py-2 mb-2  border-0 bgCol" routerLink="/aboutus">About Us</a>
+                    </div>
+                </div>
+                <img src="slider-img-1.jpg" alt="" class="d-block" style="width:100%">
+            </div>
+            <div class="carousel-item">
+               <div class="carousel-caption d-flex align-items-center h-100  justify-content-center align-items-center">
+                    <div class="text-white">
+                        <h6 class="fw-bold fontSize text-uppercase">Driving<span class="color"> Innovation,</span><br>
+                        SHAPING THE FUTURE.</h6>
+                        <p class="fw-semibold">Driving innovation, shaping the future. Your journey to success starts with our code.</p>
+                        <a class="btn btn-info px-4 text-light fw-semibold py-2 mb-2  border-0 bgCol" routerLink="/aboutus">About Us</a>
+                    </div>
+                </div>
+                <img src="slider-img-1.jpg" alt="" class="d-block" style="width:100%">
+            </div>
+        </div>
+        <!-- Left and right controls/icons -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</div>

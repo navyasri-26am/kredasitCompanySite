@@ -1,0 +1,21 @@
+/* .carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+} */
+
+/* .fontSize{
+
+} */
+@media(min-width:768px){
+    .fontSize{
+        font-size: xxx-large;
+    }
+}
+
+.carousel-caption {
+  top: 0;
+  bottom: 0;
+  
+}

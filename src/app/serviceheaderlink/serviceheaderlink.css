@@ -1,0 +1,8 @@
+.bordertype{
+    border: 1px solid black;   
+}
+
+.bordertype:hover{
+    background-color: #05a3c0;
+    color: white;
+}
